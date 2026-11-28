@@ -29,6 +29,7 @@ public class CheckoutPage {
 		checkoutPage.checkOutItems();
 		//Thread.sleep(2000);
 		Assert.assertTrue(checkoutPage.getProductOnCheckOutPage().contains(name));
+		System.out.println("CheckOut successfull");
 		
 	}
 	
