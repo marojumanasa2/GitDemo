@@ -1,0 +1,10 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 1.445 s <<< FAILURE! - in TestSuite
+CucumberOptions.TestNGRunner1.runScenario["Search experience for product search in both and offers page", "Search and place the order for products"](2)  Time elapsed: 0.206 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.manage()" because "this.driver" is null
+
+CucumberOptions.TestNGRunner1.runScenario["Search experience for product search in both and offers page", "Search and place the order for products"](2)  Time elapsed: 0.207 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.manage()" because "this.driver" is null
+
