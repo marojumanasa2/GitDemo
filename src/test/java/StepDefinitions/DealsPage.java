@@ -43,6 +43,7 @@ public class DealsPage {
 		Thread.sleep(2000);
 		//productName2 = testContextsetup.driver.findElement(By.xpath("//tr/td[1]")).getText();
 		productName2 = dealsPageObject.getProductName();
+		System.out.println("2nd commit by American user");
 	}
 	
 	public void switchToOfferPage() {
