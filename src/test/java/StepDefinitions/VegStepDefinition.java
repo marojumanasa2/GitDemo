@@ -48,6 +48,7 @@ public class VegStepDefinition {
 	{
 		landingPageObject.incrementQuantity(Integer.parseInt(quantity));
 		landingPageObject.addToCart();
+		System.out.println("Branch changes");
 	}
 	
 	
